@@ -24,6 +24,8 @@ An interactive Sudoku web application built with Vue 3 (Composition API) and bun
 `npm run dev`
 
 📂 Project Structure
+
+
 src/ - Contains the main Vue components, assets, and application logic.
 index.html - The main entry point for the application.  
 vite.config.js - Configuration file for the Vite bundler.  

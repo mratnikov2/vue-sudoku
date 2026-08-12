@@ -1,6 +1,8 @@
 # 🧩 Vue Sudoku
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/00152522-0d6b-42a5-b80e-aa520b9c3563" />
+<img width="862" height="806" alt="image" src="https://github.com/user-attachments/assets/551b1d65-23f4-4d0f-9b26-941c8fa9f92d" />
+
+
 
 
 An interactive Sudoku web application built with Vue 3 (Composition API) and bundled with Vite.

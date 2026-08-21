@@ -4,6 +4,12 @@
   align-items: center;
   font-family: sans-serif;
   margin-top: 0px;
+
+  /* Отступ сверху для челки iPhone */
+  padding-top: env(safe-area-inset-top, 20px); 
+  
+  /* Отступ снизу для полоски свайпа */
+  padding-bottom: env(safe-area-inset-bottom, 20px);
 }
 
 h1 {
@@ -21,7 +27,7 @@ h1 {
   
   /* --- НАСТРОЙКИ ФОНА --- */
   background-color: #fff;
-  background-image: url('./Logo.png'); /* Путь к картинке */
+  background-image: url('/Logo.png'); /* Путь к картинке */
   background-size: cover; 
   background-position: center; 
   gap: 1px;
